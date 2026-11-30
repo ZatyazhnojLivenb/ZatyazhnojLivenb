@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" font-family="'Segoe UI', Arial, sans-serif">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05010f"/><stop offset=".55" stop-color="#0b0630"/><stop offset="1" stop-color="#021a2b"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#00f0ff" stroke-opacity="0.06"/>
+    </pattern>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#00f0ff"/><stop offset=".7" stop-color="#b388ff" stop-opacity=".35"/><stop offset="1" stop-color="#b388ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <g>
+    <circle cx="389" cy="45" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-0.22s" repeatCount="indefinite"/></circle>
+    <circle cx="643" cy="110" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.73s" repeatCount="indefinite"/></circle>
+    <circle cx="258" cy="26" r="1.5" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-0.21s" repeatCount="indefinite"/></circle>
+    <circle cx="109" cy="127" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.84s" repeatCount="indefinite"/></circle>
+    <circle cx="757" cy="175" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.73s" repeatCount="indefinite"/></circle>
+    <circle cx="476" cy="293" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.67s" repeatCount="indefinite"/></circle>
+    <circle cx="160" cy="126" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.71s" repeatCount="indefinite"/></circle>
+    <circle cx="672" cy="205" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.74s" repeatCount="indefinite"/></circle>
+    <circle cx="767" cy="112" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.69s" repeatCount="indefinite"/></circle>
+    <circle cx="743" cy="149" r="1.5" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.33s" repeatCount="indefinite"/></circle>
+    <circle cx="559" cy="277" r="1.2" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-0.9s" repeatCount="indefinite"/></circle>
+    <circle cx="953" cy="210" r="1" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-0.25s" repeatCount="indefinite"/></circle>
+    <circle cx="360" cy="149" r="1.2" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.19s" repeatCount="indefinite"/></circle>
+    <circle cx="346" cy="294" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.54s" repeatCount="indefinite"/></circle>
+    <circle cx="198" cy="103" r="1.5" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.27s" repeatCount="indefinite"/></circle>
+    <circle cx="1154" cy="23" r="1.2" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.02s" repeatCount="indefinite"/></circle>
+    <circle cx="420" cy="149" r="1.5" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-0.21s" repeatCount="indefinite"/></circle>
+    <circle cx="112" cy="81" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-0.18s" repeatCount="indefinite"/></circle>
+    <circle cx="842" cy="194" r="1.5" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-0.85s" repeatCount="indefinite"/></circle>
+    <circle cx="463" cy="201" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.82s" repeatCount="indefinite"/></circle>
+    <circle cx="427" cy="183" r="1.5" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-0.18s" repeatCount="indefinite"/></circle>
+    <circle cx="922" cy="39" r="1" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.19s" repeatCount="indefinite"/></circle>
+    <circle cx="1100" cy="149" r="1" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.35s" repeatCount="indefinite"/></circle>
+    <circle cx="659" cy="265" r="1.5" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.59s" repeatCount="indefinite"/></circle>
+    <circle cx="334" cy="125" r="1.2" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.05s" repeatCount="indefinite"/></circle>
+    <circle cx="457" cy="69" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-0.53s" repeatCount="indefinite"/></circle>
+    <circle cx="278" cy="70" r="1.5" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.49s" repeatCount="indefinite"/></circle>
+    <circle cx="219" cy="85" r="1" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.26s" repeatCount="indefinite"/></circle>
+    <circle cx="443" cy="170" r="1" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.07s" repeatCount="indefinite"/></circle>
+    <circle cx="619" cy="185" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.37s" repeatCount="indefinite"/></circle>
+    <circle cx="1045" cy="286" r="1.5" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.19s" repeatCount="indefinite"/></circle>
+    <circle cx="473" cy="144" r="1.5" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-0.19s" repeatCount="indefinite"/></circle>
+    <circle cx="81" cy="63" r="1" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-0.33s" repeatCount="indefinite"/></circle>
+    <circle cx="721" cy="31" r="1" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.61s" repeatCount="indefinite"/></circle>
+    <circle cx="1139" cy="184" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.62s" repeatCount="indefinite"/></circle>
+    <circle cx="737" cy="45" r="1.2" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.87s" repeatCount="indefinite"/></circle>
+    <circle cx="723" cy="142" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.55s" repeatCount="indefinite"/></circle>
+    <circle cx="1192" cy="140" r="1.5" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-0.94s" repeatCount="indefinite"/></circle>
+    <circle cx="173" cy="225" r="1.2" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.44s" repeatCount="indefinite"/></circle>
+    <circle cx="830" cy="155" r="1" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.85s" repeatCount="indefinite"/></circle>
+    <circle cx="634" cy="44" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.27s" repeatCount="indefinite"/></circle>
+    <circle cx="358" cy="193" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.09s" repeatCount="indefinite"/></circle>
+    <circle cx="313" cy="110" r="1" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.07s" repeatCount="indefinite"/></circle>
+    <circle cx="267" cy="162" r="1.2" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.91s" repeatCount="indefinite"/></circle>
+    <circle cx="736" cy="237" r="1" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.42s" repeatCount="indefinite"/></circle>
+    <circle cx="982" cy="222" r="1" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="591" cy="219" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.37s" repeatCount="indefinite"/></circle>
+    <circle cx="567" cy="58" r="1.2" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.34s" repeatCount="indefinite"/></circle>
+    <circle cx="1124" cy="296" r="1.2" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-0.24s" repeatCount="indefinite"/></circle>
+    <circle cx="123" cy="141" r="1.2" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-0.61s" repeatCount="indefinite"/></circle>
+    <circle cx="749" cy="270" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.44s" repeatCount="indefinite"/></circle>
+    <circle cx="784" cy="240" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="144" cy="117" r="1" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.43s" repeatCount="indefinite"/></circle>
+    <circle cx="214" cy="237" r="1.2" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-0.26s" repeatCount="indefinite"/></circle>
+    <circle cx="1135" cy="217" r="1.5" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1136" cy="217" r="1" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.98s" repeatCount="indefinite"/></circle>
+    <circle cx="33" cy="177" r="1.5" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-2.42s" repeatCount="indefinite"/></circle>
+    <circle cx="175" cy="248" r="1.5" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.97s" repeatCount="indefinite"/></circle>
+    <circle cx="420" cy="165" r="1" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-0.06s" repeatCount="indefinite"/></circle>
+    <circle cx="959" cy="218" r="0.8" fill="#fff"><animate attributeName="opacity" values=".15;1;.15" dur="3s" begin="-1.58s" repeatCount="indefinite"/></circle>
+  </g>
+  
+  <g transform="translate(600 150)">
+    <path d="M0 0 L520 -40 A520 520 0 0 1 520 40 Z" fill="#00f0ff" opacity=".07">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g transform="translate(600 150)">
+    <ellipse cx="0" cy="0" rx="190" ry="46" fill="none" stroke="#00f0ff" stroke-opacity=".35" stroke-dasharray="4 6"/>
+<g>
+      <animateMotion dur="14s" begin="0.00s" repeatCount="indefinite" path="M190 0 A190 46 0 1 1 -190 0 A190 46 0 1 1 190 0"/>
+      <circle r="13" fill="#00f0ff" opacity=".18"/>
+      <circle r="7" fill="#00f0ff" filter="url(#glow)"/>
+      <text y="-16" font-size="12" fill="#e6ecff" text-anchor="middle" letter-spacing="2" font-family="Consolas, 'Courier New', monospace">ALGEBRA</text>
+    </g>
+<g>
+      <animateMotion dur="14s" begin="-7.00s" repeatCount="indefinite" path="M190 0 A190 46 0 1 1 -190 0 A190 46 0 1 1 190 0"/>
+      <circle r="13" fill="#00f0ff" opacity=".18"/>
+      <circle r="7" fill="#00f0ff" filter="url(#glow)"/>
+      <text y="-16" font-size="12" fill="#e6ecff" text-anchor="middle" letter-spacing="2" font-family="Consolas, 'Courier New', monospace">GEOMETRY</text>
+    </g>
+<ellipse cx="0" cy="0" rx="330" ry="78" fill="none" stroke="#b388ff" stroke-opacity=".35" stroke-dasharray="4 6"/>
+<g>
+      <animateMotion dur="22s" begin="0.00s" repeatCount="indefinite" path="M330 0 A330 78 0 1 1 -330 0 A330 78 0 1 1 330 0"/>
+      <circle r="12" fill="#b388ff" opacity=".18"/>
+      <circle r="6" fill="#b388ff" filter="url(#glow)"/>
+      <text y="-15" font-size="12" fill="#e6ecff" text-anchor="middle" letter-spacing="2" font-family="Consolas, 'Courier New', monospace">CALCULUS</text>
+    </g>
+<g>
+      <animateMotion dur="22s" begin="-7.33s" repeatCount="indefinite" path="M330 0 A330 78 0 1 1 -330 0 A330 78 0 1 1 330 0"/>
+      <circle r="12" fill="#b388ff" opacity=".18"/>
+      <circle r="6" fill="#b388ff" filter="url(#glow)"/>
+      <text y="-15" font-size="12" fill="#e6ecff" text-anchor="middle" letter-spacing="2" font-family="Consolas, 'Courier New', monospace">MECHANICS</text>
+    </g>
+<g>
+      <animateMotion dur="22s" begin="-14.67s" repeatCount="indefinite" path="M330 0 A330 78 0 1 1 -330 0 A330 78 0 1 1 330 0"/>
+      <circle r="12" fill="#b388ff" opacity=".18"/>
+      <circle r="6" fill="#b388ff" filter="url(#glow)"/>
+      <text y="-15" font-size="12" fill="#e6ecff" text-anchor="middle" letter-spacing="2" font-family="Consolas, 'Courier New', monospace">TRIGONOMETRY</text>
+    </g>
+<ellipse cx="0" cy="0" rx="480" ry="108" fill="none" stroke="#ff4fd8" stroke-opacity=".35" stroke-dasharray="4 6"/>
+<g>
+      <animateMotion dur="32s" begin="0.00s" repeatCount="indefinite" path="M480 0 A480 108 0 1 1 -480 0 A480 108 0 1 1 480 0"/>
+      <circle r="11" fill="#ff4fd8" opacity=".18"/>
+      <circle r="5" fill="#ff4fd8" filter="url(#glow)"/>
+      <text y="-14" font-size="12" fill="#e6ecff" text-anchor="middle" letter-spacing="2" font-family="Consolas, 'Courier New', monospace">ELECTRODYNAMICS</text>
+    </g>
+<g>
+      <animateMotion dur="32s" begin="-8.00s" repeatCount="indefinite" path="M480 0 A480 108 0 1 1 -480 0 A480 108 0 1 1 480 0"/>
+      <circle r="11" fill="#ff4fd8" opacity=".18"/>
+      <circle r="5" fill="#ff4fd8" filter="url(#glow)"/>
+      <text y="-14" font-size="12" fill="#e6ecff" text-anchor="middle" letter-spacing="2" font-family="Consolas, 'Courier New', monospace">OPTICS</text>
+    </g>
+<g>
+      <animateMotion dur="32s" begin="-16.00s" repeatCount="indefinite" path="M480 0 A480 108 0 1 1 -480 0 A480 108 0 1 1 480 0"/>
+      <circle r="11" fill="#ff4fd8" opacity=".18"/>
+      <circle r="5" fill="#ff4fd8" filter="url(#glow)"/>
+      <text y="-14" font-size="12" fill="#e6ecff" text-anchor="middle" letter-spacing="2" font-family="Consolas, 'Courier New', monospace">THERMODYNAMICS</text>
+    </g>
+<g>
+      <animateMotion dur="32s" begin="-24.00s" repeatCount="indefinite" path="M480 0 A480 108 0 1 1 -480 0 A480 108 0 1 1 480 0"/>
+      <circle r="11" fill="#ff4fd8" opacity=".18"/>
+      <circle r="5" fill="#ff4fd8" filter="url(#glow)"/>
+      <text y="-14" font-size="12" fill="#e6ecff" text-anchor="middle" letter-spacing="2" font-family="Consolas, 'Courier New', monospace">PROBABILITY</text>
+    </g>
+    <circle r="60" fill="url(#sun)"><animate attributeName="r" values="54;66;54" dur="4s" repeatCount="indefinite"/></circle>
+    <text y="-4" font-size="15" font-weight="800" fill="#05010f" text-anchor="middle" letter-spacing="1">MATH</text>
+    <text y="14" font-size="15" font-weight="800" fill="#05010f" text-anchor="middle" letter-spacing="1">PHYSICS</text>
+  </g>
+  
+  <g stroke="#00f0ff" stroke-width="2" fill="none" stroke-opacity=".8">
+    <path d="M14 44V14H44"/><path d="M1156 14H1186V44"/>
+    <path d="M14 256V286H44"/><path d="M1156 286H1186V256"/>
+  </g>
+  <text x="58" y="30" font-size="13" fill="#00f0ff" letter-spacing="3" font-family="Consolas, 'Courier New', monospace" opacity=".85">SECTOR 01 · SUBJECT SYSTEM</text>
+  <text x="1142" y="30" font-size="13" fill="#ff4fd8" letter-spacing="3" text-anchor="end" font-family="Consolas, 'Courier New', monospace">
+    ● SCAN ACTIVE<animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/>
+  </text>
+  <rect x="1" y="1" width="1198" height="298" rx="14" fill="none" stroke="#00f0ff" stroke-opacity=".35"/>
+</svg>
